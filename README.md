@@ -10,9 +10,9 @@ After fine-tuning on Riemann-8K, **Qwen3.8-27B solves more problems in one attem
 
 ## Model and dataset
 
-We plan to release both resources on Hugging Face alongside the paper.
+We have released both resources on HuggingFace alongside the paper.
 
-| Resource | Planned release |
+| Resource | HuggingFacce |
 | --- | --- |
 | Fine-tuned model | [Qwen3.8-27B-Riemann-8K](https://huggingface.co/WaltonFuture/Qwen3.8-27B-Riemann-8K) |
 | Training data | [Riemann-8K-SFT](https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT) |
@@ -25,14 +25,6 @@ We turn this theorem into three exercises. The first asks for a full proof. The 
 
 Two other exercise types ask the model to supply a useful intermediate lemma or repair a failed proof. The table shows how often each type occurs across Riemann-8K.
 
-| Exercise type | Distinct exercises | Verified demonstrations |
-| :--- | ---: | ---: |
-| Prove the whole theorem | 3,976 | 6,176 |
-| Continue a partial proof | 263 | 630 |
-| Propose, prove, and use an intermediate lemma | 21 | 44 |
-| Prove the theorem with hints | 514 | 1,186 |
-| Repair a proof using Lean’s diagnostic | 8 | 22 |
-| **Total** | **4,782** | **8,058** |
 
 ## How we verify solutions
 
