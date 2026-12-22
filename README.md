@@ -50,3 +50,14 @@ We sample four proofs per problem. **Pass@1** is the fraction of attempts accept
 ## Contact
 
 [Lai Wei](mailto:waltonfuture@sjtu.edu.cn) · [Weiran Huang](mailto:weiran.huang@sjtu.edu.cn)
+
+## Citation
+
+```bibtex
+@article{wei2026riemann8k,}
+  title  = {{Riemann-8K}: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data},
+  author = {Wei, Lai and Zou, Xiangyu and Kong, Linghe and Huang, Weiran},
+  year   = {2026},
+  journal = {arXiv preprint arXiv:2612.32252}
+}
+```
