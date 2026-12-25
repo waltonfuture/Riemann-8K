@@ -1,6 +1,6 @@
 # Riemann-8K
 
-**Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data**
+**[Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://arxiv.org/pdf/2612.32252)**
 
 Lai Wei · Xiangyu Zou · Linghe Kong · Weiran Huang
 
