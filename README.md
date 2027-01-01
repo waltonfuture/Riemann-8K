@@ -67,7 +67,7 @@ We sample four proofs per problem. **Pass@1** is the fraction of attempts accept
 
 ## License
 
-The code and documentation in this repository are available under the [MIT License](LICENSE).
+The code, dataset, and model are available under the [MIT License](LICENSE).
 
 ## Contact
 
