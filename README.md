@@ -65,6 +65,10 @@ We sample four proofs per problem. **Pass@1** is the fraction of attempts accept
 
 [NVIDIA’s NeMo AutoModel guide](https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/dory2-riemann) shows how to fine-tune Dory 2.0 4B on Riemann-8K and evaluate it before and after training. NVIDIA reports gains on all four Lean benchmarks after one epoch. Macro pass@1 rose from **5.25% to 13.09%** and macro pass@4 from **10.79% to 20.96%**. The NVIDIA run used the full public splits of DeepSeek-ProverBench and FATE-M.
 
+## License
+
+The code and documentation in this repository are available under the [MIT License](LICENSE). See the [dataset card](https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT) and [model card](https://huggingface.co/WaltonFuture/Qwen3.8-27B-Riemann-8K) for their respective licenses.
+
 ## Contact
 
 [Lai Wei](mailto:waltonfuture@sjtu.edu.cn) · [Weiran Huang](mailto:weiran.huang@sjtu.edu.cn)
