@@ -67,7 +67,7 @@ We sample four proofs per problem. **Pass@1** is the fraction of attempts accept
 
 ## License
 
-The code and documentation in this repository are available under the [MIT License](LICENSE). See the [dataset card](https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT) and [model card](https://huggingface.co/WaltonFuture/Qwen3.8-27B-Riemann-8K) for their respective licenses.
+The code and documentation in this repository are available under the [MIT License](LICENSE).
 
 ## Contact
 
